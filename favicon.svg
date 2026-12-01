@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#EAF6EC" />
+  <!-- Bamboo leaf -->
+  <path d="M40 16C48 12 54 14 55 18C52 24 45 26 39 23C39 20 39.5 18 40 16Z" fill="#489F5C" />
+  <path d="M41 25C49 23 54 27 54 31C49 34 43 33 39 29C39.5 27.5 40 26 41 25Z" fill="#68B879" />
+  <!-- Danso bamboo body -->
+  <rect x="24" y="8" width="12" height="48" rx="4" fill="#D4A96A" stroke="#8C6239" stroke-width="2" />
+  <!-- U-shaped notch (취구) -->
+  <path d="M27 8V12C27 13.7 28.3 15 30 15C31.7 15 33 13.7 33 12V8" fill="#5C3D1E" />
+  <!-- Bamboo node -->
+  <line x1="24" y1="21" x2="36" y2="21" stroke="#8C6239" stroke-width="2" />
+  <!-- Tone holes (지공) -->
+  <circle cx="30" cy="27" r="2.3" fill="#4A3219" />
+  <circle cx="30" cy="34" r="2.3" fill="#4A3219" />
+  <circle cx="30" cy="41" r="2.3" fill="#4A3219" />
+  <circle cx="30" cy="48" r="2.3" fill="#4A3219" />
+</svg>
